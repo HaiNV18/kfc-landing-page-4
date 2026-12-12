@@ -1,0 +1,18 @@
+id,name,category,price,unit,description,image,badge,available
+ga-ran,Gà rán,Gà rán,40000,miếng,"Gà tươi tẩm ướp đậm đà, lớp vỏ vàng giòn rụm bên ngoài và thịt mềm ngọt bên trong.",images/ga-ran.webp,Bán chạy,TRUE
+ga-cay,Gà rán cay,Gà rán,42000,miếng,"Gà rán phủ lớp gia vị cay nồng đặc trưng, giòn tan và đậm vị.",images/ga-cay.webp,Cay nồng,TRUE
+ga-khong-xuong,Gà không xương,Gà rán,45000,phần,"Phi lê gà không xương chiên giòn, tiện lợi và dễ thưởng thức.",images/ga-khong-xuong.webp,,TRUE
+canh-ga-hot-wings,Cánh gà Hot Wings,Gà rán,55000,3 miếng,Cánh gà chiên giòn tẩm sốt cay ngọt hấp dẫn.,images/canh-ga.webp,Mới,TRUE
+ga-popcorn,Gà Popcorn,Gà rán,38000,phần,"Những viên gà nhỏ chiên giòn, thích hợp ăn vặt cùng bạn bè.",images/ga-popcorn.webp,,TRUE
+burger-zinger,Burger Zinger,Burger & Cơm,55000,cái,"Burger kẹp phi lê gà cay giòn, rau xà lách tươi và sốt mayonnaise.",images/burger-zinger.webp,Bán chạy,TRUE
+burger-tom,Burger Tôm,Burger & Cơm,49000,cái,Burger nhân tôm chiên giòn cùng sốt đặc biệt béo ngậy.,images/burger-tom.webp,,TRUE
+com-ga-ran,Cơm gà rán,Burger & Cơm,50000,phần,Cơm trắng dẻo thơm ăn kèm gà rán giòn và súp rau.,images/com-ga-ran.webp,,TRUE
+mi-y-ga,Mì Ý sốt bò bằm,Burger & Cơm,40000,phần,"Mì Ý sốt cà chua bò bằm đậm đà, phủ phô mai.",images/mi-y.webp,,TRUE
+khoai-tay-chien,Khoai tây chiên,Món ăn kèm,20000,phần,"Những thanh khoai tây vàng óng chiên giòn nóng hổi, thơm bùi vừa miệng.",images/khoai-tay-chien.webp,Giòn rụm,TRUE
+khoai-tay-nghien,Khoai tây nghiền,Món ăn kèm,18000,hộp,"Khoai tây nghiền mịn béo, rưới sốt gravy truyền thống.",images/khoai-tay-nghien.webp,,TRUE
+salad-bap-cai,Salad bắp cải,Món ăn kèm,15000,hộp,Bắp cải và cà rốt thái sợi trộn sốt chua ngọt thanh mát.,images/salad.webp,,TRUE
+pepsi,Pepsi,Đồ uống,10000,ly,"Nước ngọt có ga mát lạnh sảng khoái, giải nhiệt tức thì.",images/pepsi.webp,Mát lạnh,TRUE
+7up,7Up,Đồ uống,10000,ly,"Nước ngọt vị chanh có ga, thanh mát dễ chịu.",images/7up.webp,,TRUE
+Cocacola,Cocacola,Đồ uống,10000,ly,"Nước ngọt có ga, thanh mát dễ chịu.",images/Cocacola.webp,,TRUE
+kem-sundae,Kem Sundae,Tráng miệng,15000,ly,Kem vani mềm mịn phủ sốt socola hoặc dâu.,images/kem-sundae.webp,,TRUE
+sprite,sprite,Đồ uống,10000,ly,"Nước ngọt có ga, thanh mát dễ chịu.",images/Cocacola.webp,,TRUE
